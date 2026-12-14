@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.jpg" alt="Noctave: when the exchange closes, the night desk opens"></p>
+<p align="center"><img src="banner.jpg" alt="Noctave: a night colonnade with one bay per desk under the exchange clock"></p>
 
 <h3 align="center">A night desk for tokenized US stocks. Four settlement contracts for the 135.5 hours a week NYSE is closed, each fixing one thing a closed market breaks.</h3>
 
